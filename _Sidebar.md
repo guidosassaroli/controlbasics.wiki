@@ -5,3 +5,8 @@
 - [Pole Placement](Pole-Placement)
 - [Hinf](Hinf)
 - [LQR](LQR)
+- [MPC](MPC)
+- [Reinforcement Learning](Reinforcement-Learning)
+- [Useful Tools](Useful-Tools)
+- [About the author](About-the-author)
+
