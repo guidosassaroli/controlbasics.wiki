@@ -2,6 +2,8 @@ Proportional-Integral-Derivative (PID) control is the most widely used control a
 
 As the name implies, the PID algorithm is built around three fundamental components—proportional, integral, and derivative terms. These parameters are adjusted to achieve an optimal system response.
 
+![PID Scheme](https://raw.githubusercontent.com/guidosassaroli/controlbasics/refs/heads/main/Figures/PID_scheme.png)
+
 The basic form of a PID controller can be described with this differential equation:
 
 $$
@@ -50,6 +52,9 @@ In a standard PID controller, the integral part keeps accumulating error over ti
 Integral windup happens when the controller output is saturated but the integral term keeps accumulating error as if nothing is wrong. This causes overshoot, slow recovery, and unstable behavior. Basically, the controller is "trying too hard" and doesn’t realize it’s already doing all it can.
 
 **Anti-windup** is a technique used to limit or correct the integral term when the controller output is saturated. It keeps the integral part from accumulating error that it can’t act on.
+
+![AW-PID Scheme](https://raw.githubusercontent.com/guidosassaroli/controlbasics/refs/heads/main/Figures/AW_PID_scheme.png)
+
 
 There are a few common methods, but a popular one is:
 
