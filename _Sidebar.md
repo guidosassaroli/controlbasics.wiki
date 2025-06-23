@@ -2,3 +2,6 @@
 - [Key concepts](Key-concepts)
 - [PID](PID)
 - [Loop Shaping](Loop-Shaping)
+- [Pole Placement](Pole-Placement)
+- [Hinf](Hinf)
+- [LQR](LQR)
