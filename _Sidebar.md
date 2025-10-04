@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Key concepts](Key-concepts)
-- [Information in control systems](Information-in-control-systems)
+- [Signal processing](Signal-processing)
 - [PID](PID)
 - [Loop Shaping](Loop-Shaping)
 - [Pole Placement](Pole-Placement)
