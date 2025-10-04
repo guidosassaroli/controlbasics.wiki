@@ -1,7 +1,7 @@
 ## Why does signal processing matter in control?
 
 Control engineering is all about driving a system toward a desired state. These systems can belong to very different domains: mechanical, electronic, energetic (of any sort), hydraulic, financial, or even biological. And the desired state can also vary a lot: do we want to improve performance? do we want to guarantee stability? do we want to implement some kind of autonomous reasoning?
-What all these situations have in common, in all their possible combinations, is the need for \textit{good} information.
+What all these situations have in common, in all their possible combinations, is the need for _good_ information.
 
 Let’s take a simple example: imagine you’re assigned a school project where you have to program a pick-and-place robotic arm. The task is straightforward: pick up a ball and place it in a cup. To do so, you rely on information collected by a camera pointing at the robot’s movements. With the sensor information (the camera), you design a reference trajectory based on the robot’s kinematics, and then implement a PID controller to follow that reference. Easy, right? But here comes the twist: for budget reasons, you’re constrained to a microcontroller with limited memory, so you have to use a low-resolution camera. Now your reference is based on a handful of pixels. When you check the camera feed, you discover that the signal is jittery, sensitive to shadows and light variations, and doesn’t smoothly capture the robot’s position. After you implement the controller, instead of a steady motion, the gripper “shakes” on its way to the target, slowing down the cycle time and often dropping the ball outside the cup.
 
