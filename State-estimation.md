@@ -1,0 +1,70 @@
+# Why do we need state estimation?
+
+One might think control engineering is all about designing control strategies. True enough—but no control strategy can exist without access to the system’s states.  
+You probably learned that before doing anything, we ask: *Is the system controllable?* That tells us whether our control action can even hope to achieve the desired objective.  
+Yet there’s another question just as crucial: *Can we actually measure the state we want to control?*  
+If the answer is no—and it often is—we need to **estimate** the state. In other words, we must create a *virtual sensor* capable of reconstructing the values of the unmeasurable states we rely on to compute our control law.  
+This process is the essence of **state estimation**, a cornerstone of modern control engineering.
+
+Let us see some examples in different domains.
+
+### Automotive
+Have you ever heard of **vehicle speed sensors**? Not the ones in your car that (under-)estimate speed from wheel rotations. I'm talking about the really fancy ones, the kind that can cost **tens of thousands of dollars**—so basically only for prototyping.  
+Turns out, a big part of **vehicle dynamics control** is estimating vehicle speed, and you often need the **sideslip angle** too. Both rely on **advanced state estimation algorithms**, which we’ll get to in this chapter.
+
+### Aerial Robotics
+Suppose one day you wake up and decide to make your **quadrotor fly**. You did your homework and equipped it with one or more **IMUs** (accelerometer, gyroscope, and magnetometer). So reading yaw, pitch, and roll should be easy… right?  
+Wrong. **Gyros drift**, **accelerometers lie**, and the **magnetometer** can get confused by your phone’s magnetic case. The estimator will have to make your drone look stable rather than possessed.
+
+### Chemical Process Control
+What's more important than **temperature** in a chemical reaction? Since it’s crucial, let’s put a **temperature sensor inside the reactor**—just make sure it can float in the possibly corrosive compound you’re dealing with :)  
+Jokes aside, sometimes sensors **cannot be physically placed**. In those cases, engineers design **model-based observers** to allow safe operation and **optimal control**.
+
+
+# State estimators and observers overview
+
+Years of control theory have produced a state estimator for every occasion.
+
+## Classical linear observers
+
+### Luenberger observer
+
+### Kalman filter
+
+## Nonlinear extensions
+
+### Extended Kalman filter (EKF)
+
+### Unscented Kalman filter (UKF)
+
+### Ensemble Kalman filter (EnKF)
+
+## Robust and adaptive observers
+
+### Sliding Mode Observer (SMO)
+
+### Adaptive Observers
+
+### H$`\infty`$ Observer
+
+## Data-Driven and Modern Variants
+
+### Moving Horizon Estimator (MHE)
+
+### Particle Filter (PF)
+
+### Neural or Learning-Based Observers
+
+
+# Down to the equations
+
+## Luenberger observer
+
+
+## Kalman filters
+
+### (Linear) Kalman Filter
+
+### Extended Kalman Filter
+
+### Unscented Kalman Filter
