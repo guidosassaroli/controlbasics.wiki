@@ -7,6 +7,7 @@
 - [Hinf](Hinf)
 - [LQR](LQR)
 - [MPC](MPC)
+- [State Estimation](State-estimation)
 - [Reinforcement Learning](Reinforcement-Learning)
 - [Useful Tools](Useful-Tools)
 - [About the author](About-the-author)
