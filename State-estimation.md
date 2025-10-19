@@ -29,14 +29,14 @@ Years of control theory have produced a state estimator for every need.
 
 **Case without disturbances**
 
-![alt](Figures/Est_no_dist.drawio.svg)
+![alt](https://github.com/guidosassaroli/controlbasics/blob/main/Figures/Est_no_dist.drawio.svg)
 
 Let us start with the simplest observers, built upon the classical control theory. We start from linear state space systems model without disturbances of the form
 
 $`
 \begin{cases}
 \dot x(t)=Ax(t)+Bu(t)\\
-y(t)=Cx(t)+Du(t)+Nd(t)
+y(t)=Cx(t)+Du(t)
 \end{cases}
 `$
 
@@ -58,6 +58,47 @@ $`
 
 We can see that making the estimation error asymptotically go to zero reduces to finding a matrix $L$ such that $(A-LC)$ has eigenvalues with negative real part!
 The difference between Luenberger observer and Kalman filter lies in how to build $L$.
+
+
+**Case with disturbances**
+
+When there are disturbances, we first update the state space model as
+
+$`
+\begin{cases}
+\dot x(t)=Ax(t)+Bu(t)+Md(t)\\
+y(t)=Cx(t)+Du(t)+Nd(t)
+\end{cases}
+`$
+
+The, we need to distinguish two cases:
+
+_1. Measurable disturbances_
+
+I, this case, all we need to do is to update the estimator equation as
+
+$`
+\dot{\hat x}(t)=A\hat x(t)+Bu(t)+Md(t)+L\big[y(t)-C\hat x(t)-Du(t)-Nd(t)\big]
+`$
+
+Since disturbances are known they can be cancelled out and we will still obtain an estimation error going to zero:
+$`
+\dot e(t)=(A-LC)e(t) \Longrightarrow \hat x\rightarrow x
+`$
+
+_2. Non measurable disturbances_
+
+In this case, things get a bit more complicated. If we leave everything as it is, we will have an estimator expression where we can't add compensate disturbances
+$`
+\dot{\hat x}(t)=A\hat x(t)+L\big[y(t)-C\hat x(t)-Du(t)\big]
+`$
+And, consequently, the estimation error can't go to zero, not even with constant $d$:
+$`
+\dot e(t)=(A-LC)e(t)+(M-LN)d(t) \Longrightarrow \hat x\ \cancel\rightarrow\ x
+`$
+However there's a solution for cases where $d$ is constant, or at least constant for long periods of time: state extension.
+
+![alt](url)
 
 ### Luenberger observer
 
