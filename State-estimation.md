@@ -29,7 +29,7 @@ Years of control theory have produced a state estimator for every need.
 
 **Case without disturbances**
 
-![alt](url)
+![alt](Figures/Est_no_dist.drawio.svg)
 
 Let us start with the simplest observers, built upon the classical control theory. We start from linear state space systems model without disturbances of the form
 
