@@ -27,13 +27,37 @@ Years of control theory have produced a state estimator for every need.
 
 ## Classical linear observers
 
-Let us start with the simplest observers, built upon the classical control theory. We start from linear state space systems model of the form
-$$
+**Case without disturbances**
+
+![alt](url)
+
+Let us start with the simplest observers, built upon the classical control theory. We start from linear state space systems model without disturbances of the form
+
+$`
 \begin{cases}
-\dot x(t)=Ax(t)+Bu(t)+Md(t)//
+\dot x(t)=Ax(t)+Bu(t)\\
 y(t)=Cx(t)+Du(t)+Nd(t)
 \end{cases}
-$$
+`$
+
+and we want to build an estimate of this system
+
+$`
+\begin{cases}
+\hat{\dot x}(t)=A\hat x(t)+Bu(t)+L\big(y(t) - \hat y(t)\big)\\
+\hat y(t)=C\hat x(t)+Du(t)
+\end{cases}
+`$
+
+by updating the state estimate with a feedback given by the measurement error $y(t) - \hat y(t)$.
+Therefore, the estimation error $e(t)$ can be computed as $e(t)=x(t)-\hat x(t)$, and its dynamics can be computed as
+
+$`
+\dot e(t)=\dot x(t)-\hat{\dot x}(t)=Ax(t)+Bu(t) - A\hat x(t)+Bu(t)+L\big(y(t) - \hat y(t)\big) = A\big(x(t)-\hat x(t)\big)+L\big(Cx(t)+Du(t) - C\hat x(t)-Du(t)\big)= (A-LC)e(t)
+`$
+
+We can see that making the estimation error asymptotically go to zero reduces to finding a matrix $L$ such that $(A-LC)$ has eigenvalues with negative real part!
+The difference between Luenberger observer and Kalman filter lies in how to build $L$.
 
 ### Luenberger observer
 
