@@ -23,9 +23,17 @@ Jokes aside, sometimes sensors **cannot be physically placed**. In those cases, 
 
 # State estimators and observers overview
 
-Years of control theory have produced a state estimator for every occasion.
+Years of control theory have produced a state estimator for every need.
 
 ## Classical linear observers
+
+Let us start with the simplest observers, built upon the classical control theory. We start from linear state space systems model of the form
+$$
+\begin{cases}
+\dot x(t)=Ax(t)+Bu(t)+Md(t)//
+y(t)=Cx(t)+Du(t)+Nd(t)
+\end{cases}
+$$
 
 ### Luenberger observer
 
