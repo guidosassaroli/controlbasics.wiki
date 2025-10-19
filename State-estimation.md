@@ -98,7 +98,7 @@ $`
 `$
 However there's a solution for cases where $d$ is constant, or at least constant for long periods of time: state extension.
 
-![alt](url)
+![alt](https://github.com/guidosassaroli/controlbasics/blob/main/Figures/Est_dist.drawio.svg)
 
 ### Luenberger observer
 
