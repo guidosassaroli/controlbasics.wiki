@@ -10,5 +10,6 @@
 - [State estimation](State-estimation)
 - [Reinforcement Learning](Reinforcement-Learning)
 - [Useful Tools](Useful-Tools)
+- [Resources](Resources)
 - [About the author](About-the-author)
 
