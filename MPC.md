@@ -31,12 +31,13 @@ $$
 $$
 
 Furthermore, the cost function must be minimized respecting the constraints on states and control actions:
+
 $$
-x_{min} \leq y_k \leq x_{max}
+    x_{min} \leq y_k \leq x_{max}
 $$
 
 $$
-u_{min} \leq u_k \leq u_{max}           
+    u_{min} \leq u_k \leq u_{max}           
 $$
 
 The following Algorithm explains how the MPC works. It receives as input the objective function $J_N$, the dynamic prediction model $f(x,\dot{x}, u)$, the horizon $T$ and the initial guess $\hat{u}_{1:T}$, that is the previous solution of the MPC.
