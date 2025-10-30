@@ -93,7 +93,7 @@ Recent studies have used incremental stability $[11]$ to obtain a lower bound on
 In the Python notebook `MPC.jpynb` an implementation of a linear MPC is presented. 
 The system controlled is similar to a cart on a 1D track. So the controller is a trajectory tracker for this cart. 
 
-There is also an example implemented in CasADi in `guidosassaroli/mobile_robot_MPC` repository that you can find at this [link](https://github.com/guidosassaroli/mobile_robot_MPC/blob/main/linear_mpc.ipynb). 
+There is also an example implemented in CasADi in `guidosassaroli/mobile_robot_MPC` repository that you can find at this [link](https://github.com/guidosassaroli/mobile_robot_MPC/blob/main/linear_mpc.ipynb). The Jupyter Notebook is well commented and you will find a detailed explanation of the example. 
 
 ### Example: Nonlinear MPC
-Work in progress.
+Furthermore, a nonlinear MPC is implemented in CasADi in the repository `guidosassaroli/mobile_robot_MPC` at the following [link](https://github.com/guidosassaroli/mobile_robot_MPC/blob/main/nonlinear_mpc.ipynb). This Jupyter Notebook is well commented too. 
